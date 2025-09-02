@@ -17,8 +17,8 @@ Retrieval-Augmented Generation (RAG) is a powerful approach for combining large 
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/your-username/LG_Refrigerator_RAG.git
-    cd LG_Refrigerator_RAG
+    git clone https://github.com/PoojaPrakash27/LG-Refrigerator-AI-Assistant.git
+    cd LG-Refrigerator-AI-Assistant
     ```
 
 2. Install dependencies:
